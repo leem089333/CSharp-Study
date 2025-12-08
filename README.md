@@ -33,3 +33,20 @@ ex.
 3 + 5 = 8
 5 + 8 = 13
 (1,2,3,5,8,13)
+
+foreach
+int[] Fibonacci = new int[] { 0, 1, 1, 2, 3, 5, 8, 13 };
+
+foreach (int element in Fibonacci)
+{
+    Console.WriteLine(element + "_");
+}
+Console.Write("end"); //배열 Fibonacci 안에 있는 값들을 처음부터 끝까지 하나씩 element에 넣어서 실행
+
+while
+int i = 0;
+while (i < 10)
+{
+    i++;
+}
+Console.Write(i); //처음에 i는 0, while 문에서 조건 i < 10이 true인 동안 반복, 루프 안에서 i를 계속 1씩 증가, i가 10이 되면 조건이 false가 되어 종료
