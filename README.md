@@ -34,7 +34,7 @@ ex.
 5 + 8 = 13
 (1,2,3,5,8,13)
 
-foreach
+foreach //리스트에서 하나씩 꺼내서 쓰기
 int[] Fibonacci = new int[] { 0, 1, 1, 2, 3, 5, 8, 13 };
 
 foreach (int element in Fibonacci)
@@ -43,10 +43,20 @@ foreach (int element in Fibonacci)
 }
 Console.Write("end"); //배열 Fibonacci 안에 있는 값들을 처음부터 끝까지 하나씩 element에 넣어서 실행
 
-while
+while //조건이 참인지 먼저 검사하고 나서 반복 실행하는 구조
 int i = 0;
 while (i < 10)
 {
     i++;
 }
-Console.Write(i); //처음에 i는 0, while 문에서 조건 i < 10이 true인 동안 반복, 루프 안에서 i를 계속 1씩 증가, i가 10이 되면 조건이 false가 되어 종료
+Console.Write(i); //처음에 i는 0, while 문에서 조건 i < 10이 true인 동안 반복, 루프 안에서 i를 계속 1씩 증가, i가 10이 되면 조건이 false가 되어 종료(마지막 출력 값 10)
+
+do while //코드를 먼저 한 번 실행하고 나서 조건을 검사하는 구조
+int i = 0;
+do
+{
+    i++;
+} while (i < 0);
+
+Console.Write(i); //코드 딱 한 번은 무조건 실행됨, i++ 해서 i는 1이 됨, while 조건 i < 0 비교 → false, 종료(마지막 출력 값 1)
+
